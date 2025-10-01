@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: 138 79 255;
+  --color-primary-hover: 123 70 229;
+  --color-secondary: 255 99 195;
+  --color-accent: 0 217 255;
+  --color-bg-light: 245 243 255;
+  --color-bg-dark: 26 16 60;
+  --color-text-light: 251 250 255;
+  --color-text-dark: 46 34 82;
+}
+
+.dark {
+  --color-bg-light: 26 16 60;
+  --color-bg-dark: 26 16 60;
+  --color-text-light: 251 250 255;
+  --color-text-dark: 251 250 255;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  color: rgb(var(--color-text-dark));
+  background-color: rgb(var(--color-bg-light));
+}
+
+.dark body {
+  color: rgb(var(--color-text-light));
+  background-color: rgb(var(--color-bg-dark));
+}
+
+.auth-input-field {
+  @apply w-full px-3 py-2 sm:px-4 sm:py-3 rounded-2xl bg-white/80 dark:bg-bg-dark/80 border-2 border-primary/20 focus:border-primary focus:ring-2 focus:ring-primary/50 outline-none transition-all shadow-lg shadow-primary/10 hover:shadow-primary/20 text-sm sm:text-base;
+}
+
+.auth-button {
+  @apply w-full px-3 py-2 sm:px-4 sm:py-3 rounded-2xl bg-primary text-white font-bold text-base sm:text-lg hover:bg-primary-hover transition-all shadow-lg shadow-primary/30 hover:shadow-xl hover:shadow-primary/40 transform hover:-translate-y-1 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+/* Mobile-first responsive design */
+@media (max-width: 640px) {
+  .container {
+    @apply px-3;
+  }
+  
+  .grid-responsive {
+    @apply grid-cols-1;
+  }
+  
+  .text-responsive {
+    @apply text-sm;
+  }
+  
+  .p-responsive {
+    @apply p-3;
+  }
+  
+  .gap-responsive {
+    @apply gap-2;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-purple-100 dark:bg-bg-dark;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-primary/50 dark:bg-primary/80 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-primary/70 dark:bg-primary;
+}
+
+/* Smooth transitions */
+* {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, transform, box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+}

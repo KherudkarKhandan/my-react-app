@@ -1,0 +1,163 @@
+{
+  "classes": {
+    "9": {
+      "history": {
+        "name": "History",
+        "color": "orange",
+        "chapters": [
+          { "id": "9-hist-1", "title": "The French Revolution", "summary": "Causes, events and impact of the French Revolution.", "pdfUrl": "https://drive.google.com/file/d/1AHQmqaVxRu-twRJoAdovOb2I1L7ylK4q/view?usp=drive_link", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-hist-2", "title": "Socialism in Europe and the Russian Revolution", "summary": "The rise of socialism and the 1917 revolution.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-hist-3", "title": "Nazism and the Rise of Hitler", "summary": "Understanding Nazi ideology and Hitler's ascent.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-hist-4", "title": "Forest Society and Colonialism", "summary": "The impact of colonialism on forest communities.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-hist-5", "title": "Pastoralists in the Modern World", "summary": "Changes in the lives of pastoral communities.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" }
+        ]
+      },
+      "geography": {
+        "name": "Geography",
+        "color": "blue",
+        "chapters": [
+          { "id": "9-geo-1", "title": "India – Size and Location", "summary": "India's geographical placement and dimensions.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-geo-2", "title": "Physical Features of India", "summary": "Exploring mountains, plains, and plateaus.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-geo-3", "title": "Drainage", "summary": "Understanding the river systems of India.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-geo-4", "title": "Climate", "summary": "Factors affecting India's climate and seasons.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-geo-5", "title": "Natural Vegetation and Wildlife", "summary": "India's diverse flora and fauna.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-geo-6", "title": "Population", "summary": "Population distribution, density, and growth.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" }
+        ]
+      },
+      "pol-sci": {
+        "name": "Political Science",
+        "color": "yellow",
+        "chapters": [
+          { "id": "9-pol-1", "title": "Democracy in the Contemporary World", "summary": "The global spread and challenges of democracy.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-pol-2", "title": "What is Democracy? Why Democracy?", "summary": "Defining and understanding the value of democracy.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-pol-3", "title": "Constitutional Design", "summary": "The making of the Indian Constitution.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-pol-4", "title": "Electoral Politics", "summary": "How elections are conducted in India.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-pol-5", "title": "Working of Institutions", "summary": "Parliament, executive, and judiciary.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-pol-6", "title": "Democratic Rights", "summary": "Fundamental rights guaranteed to citizens.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" }
+        ]
+      },
+      "economics": {
+        "name": "Economics",
+        "color": "green",
+        "chapters": [
+          { "id": "9-eco-1", "title": "The Story of Village Palampur", "summary": "An introduction to basic economic concepts.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-eco-2", "title": "People as Resource", "summary": "The role of human capital in development.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-eco-3", "title": "Poverty as a Challenge", "summary": "Understanding the dimensions of poverty.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-eco-4", "title": "Food Security in India", "summary": "Ensuring availability and access to food.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" }
+        ]
+      },
+      "physics": {
+        "name": "Physics",
+        "color": "blue",
+        "chapters": [
+          { "id": "9-phy-1", "title": "Motion", "summary": "Describing motion, speed, and velocity.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-phy-2", "title": "Force and Laws of Motion", "summary": "Newton's laws and their applications.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-phy-3", "title": "Gravitation", "summary": "The universal law of gravitation.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-phy-4", "title": "Work and Energy", "summary": "Concepts of work, power, and energy.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-phy-5", "title": "Sound", "summary": "Production and propagation of sound waves.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" }
+        ]
+      },
+      "chemistry": {
+        "name": "Chemistry",
+        "color": "green",
+        "chapters": [
+          { "id": "9-chem-1", "title": "Matter in Our Surroundings", "summary": "States of matter and their properties.", "pdfUrl": "https://drive.google.com/file/d/1rNcjS4rt2zKEF3EqY_aJQW9RyYmrEum4/view?usp=drive_link", "videoUrl": "#", "quizUrl": "https://forms.gle/AZHhvH7catsdsw4D6", "mindmapUrl": "#" },
+          { "id": "9-chem-2", "title": "Is Matter Around Us Pure?", "summary": "Mixtures, solutions, and separation techniques.", "pdfUrl": "https://drive.google.com/file/d/1Q076oghbozhdeOt7XLJRMJJZNjkx6fqS/view?usp=drive_link", "videoUrl": "#", "quizUrl": "https://forms.gle/Un9QTk9ACqmGzoca6", "mindmapUrl": "#" },
+          { "id": "9-chem-3", "title": "Atoms and Molecules", "summary": "Laws of chemical combination and mole concept.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-chem-4", "title": "Structure of the Atom", "summary": "Atomic models, electrons, protons, and neutrons.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" }
+        ]
+      },
+      "biology": {
+        "name": "Biology",
+        "color": "orange",
+        "chapters": [
+          { "id": "9-bio-1", "title": "The Fundamental Unit of Life", "summary": "Cell theory, structure, and organelles.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-bio-2", "title": "Tissues", "summary": "Plant and animal tissues.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-bio-3", "title": "Diversity in the Living World", "summary": "Classification of organisms.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-bio-4", "title": "Why Do We Fall Ill?", "summary": "Health, disease, and its causes.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "9-bio-5", "title": "Natural Resources", "summary": "Air, water, soil, and biogeochemical cycles.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" }
+        ]
+      }
+    },
+    "10": {
+      "history": {
+        "name": "History",
+        "color": "orange",
+        "chapters": [
+          { "id": "10-hist-1", "title": "The Rise of Nationalism in Europe", "summary": "The making of nation-states in Europe.", "pdfUrl": "https://drive.google.com/file/d/1hEYLYm_zfRiK673dl30M9tTS9J3buL2Q/view?usp=drive_link", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-hist-2", "title": "Nationalism in India", "summary": "The Indian freedom struggle.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-hist-3", "title": "The Making of a Global World", "summary": "Pre-modern world and the 19th century.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-hist-4", "title": "The Age of Industrialisation", "summary": "Proto-industrialisation and factories.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-hist-5", "title": "Print Culture and the Modern World", "summary": "The history of print and its impact.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" }
+        ]
+      },
+      "geography": {
+        "name": "Geography",
+        "color": "blue",
+        "chapters": [
+          { "id": "10-geo-1", "title": "Resources and Development", "summary": "Types of resources and sustainable development.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-geo-2", "title": "Forest and Wildlife Resources", "summary": "Conservation of flora and fauna.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-geo-3", "title": "Water Resources", "summary": "Water scarcity and conservation methods.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-geo-4", "title": "Agriculture", "summary": "Types of farming and major crops.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-geo-5", "title": "Mineral and Energy Resources", "summary": "Types and conservation of minerals.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-geo-6", "title": "Manufacturing Industries", "summary": "Importance and location of industries.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-geo-7", "title": "Life Lines of National Economy", "summary": "Transport, communication, and trade.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" }
+        ]
+      },
+      "pol-sci": {
+        "name": "Political Science",
+        "color": "yellow",
+        "chapters": [
+          { "id": "10-pol-1", "title": "Power Sharing", "summary": "Why power sharing is desirable.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-pol-2", "title": "Federalism", "summary": "What makes India a federal country.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-pol-3", "title": "Democracy and Diversity", "summary": "Social differences and political expression.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-pol-4", "title": "Gender, Religion and Caste", "summary": "Politics and social inequalities.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-pol-5", "title": "Political Parties", "summary": "Meaning, functions, and types of parties.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-pol-6", "title": "Outcomes of Democracy", "summary": "Assessing the results of democracy.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" }
+        ]
+      },
+      "economics": {
+        "name": "Economics",
+        "color": "green",
+        "chapters": [
+          { "id": "10-eco-1", "title": "Development", "summary": "Different development goals and national development.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-eco-2", "title": "Sectors of the Indian Economy", "summary": "Primary, secondary, and tertiary sectors.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-eco-3", "title": "Money and Credit", "summary": "Modern forms of money and loan activities.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-eco-4", "title": "Globalisation and the Indian Economy", "summary": "The impact of globalisation on India.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+          { "id": "10-eco-5", "title": "Consumer Rights", "summary": "The consumer movement and rights.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" }
+        ]
+      },
+      "physics": {
+        "name": "Physics",
+        "color": "blue",
+        "chapters": [
+            { "id": "10-phy-1", "title": "Light – Reflection and Refraction", "summary": "Understanding the principles of light.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+            { "id": "10-phy-2", "title": "Human Eye and the Colourful World", "summary": "The workings of the human eye.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+            { "id": "10-phy-3", "title": "Electricity", "summary": "Concepts of electric current and circuits.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+            { "id": "10-phy-4", "title": "Magnetic Effects of Current", "summary": "Exploring magnetism and electromagnetism.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" }
+        ]
+      },
+      "chemistry": {
+        "name": "Chemistry",
+        "color": "green",
+        "chapters": [
+            { "id": "10-chem-1", "title": "Chemical Reactions and Equations", "summary": "Balancing and types of chemical reactions.", "pdfUrl": "https://drive.google.com/file/d/1P5nz39kqm_QENcqiB0YdN3R8OwMmcMev/view?usp=drive_link", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+            { "id": "10-chem-2", "title": "Acids, Bases and Salts", "summary": "Properties and reactions of acids and bases.", "pdfUrl": "https://drive.google.com/file/d/1O7pRKzQCUOMvr6HqhEexkf_3gmYmmdOM/view?usp=drive_link", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+            { "id": "10-chem-3", "title": "Metals and Non-metals", "summary": "Physical and chemical properties.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+            { "id": "10-chem-4", "title": "Carbon and Its Compounds", "summary": "Versatile nature of carbon and organic compounds.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" }
+        ]
+      },
+      "biology": {
+        "name": "Biology",
+        "color": "orange",
+        "chapters": [
+            { "id": "10-bio-1", "title": "Life Processes", "summary": "Nutrition, respiration, and excretion.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+            { "id": "10-bio-2", "title": "Control and Coordination", "summary": "Nervous system and hormones.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+            { "id": "10-bio-3", "title": "How do Organisms Reproduce?", "summary": "Asexual and sexual reproduction.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+            { "id": "10-bio-4", "title": "Heredity and Evolution", "summary": "Mendel's contributions and evolution.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" },
+            { "id": "10-bio-5", "title": "Our Environment", "summary": "Ecosystems and environmental problems.", "pdfUrl": "#", "videoUrl": "#", "quizUrl": "#", "mindmapUrl": "#" }
+        ]
+      }
+    }
+  }
+}
